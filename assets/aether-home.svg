@@ -1,0 +1,352 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <!-- Sky & Signature Google / Gemini Aurora Atmosphere -->
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#060911" />
+      <stop offset="44%" stop-color="#0b1222" />
+      <stop offset="78%" stop-color="#111a2e" />
+      <stop offset="100%" stop-color="#0b101a" />
+    </linearGradient>
+
+    <radialGradient id="aurora-blue" cx="38%" cy="30%" r="48%">
+      <stop offset="0%" stop-color="#4285F4" stop-opacity="0.22" />
+      <stop offset="55%" stop-color="#4285F4" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#0b101a" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="aurora-gemini" cx="62%" cy="32%" r="44%">
+      <stop offset="0%" stop-color="#9B72CB" stop-opacity="0.2" />
+      <stop offset="50%" stop-color="#D96570" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#0b101a" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="aurora-green" cx="26%" cy="62%" r="32%">
+      <stop offset="0%" stop-color="#34A853" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#34A853" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="aurora-yellow" cx="76%" cy="60%" r="30%">
+      <stop offset="0%" stop-color="#FBBC04" stop-opacity="0.13" />
+      <stop offset="100%" stop-color="#FBBC04" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="gemini-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4285F4" />
+      <stop offset="48%" stop-color="#9B72CB" />
+      <stop offset="100%" stop-color="#D96570" />
+    </linearGradient>
+
+    <linearGradient id="google-bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4285F4" />
+      <stop offset="33%" stop-color="#EA4335" />
+      <stop offset="66%" stop-color="#FBBC04" />
+      <stop offset="100%" stop-color="#34A853" />
+    </linearGradient>
+
+    <!-- Isometric Deck & Architecture -->
+    <linearGradient id="deck-top" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a2640" />
+      <stop offset="55%" stop-color="#121c30" />
+      <stop offset="100%" stop-color="#0e1626" />
+    </linearGradient>
+    <linearGradient id="deck-left" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#111d33" />
+      <stop offset="100%" stop-color="#070c16" />
+    </linearGradient>
+    <linearGradient id="deck-right" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#192845" />
+      <stop offset="100%" stop-color="#090f1c" />
+    </linearGradient>
+
+    <linearGradient id="spire-l" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4285F4" stop-opacity="0.82" />
+      <stop offset="50%" stop-color="#33457d" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#0e172a" stop-opacity="0.98" />
+    </linearGradient>
+    <linearGradient id="spire-r" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9B72CB" stop-opacity="0.85" />
+      <stop offset="42%" stop-color="#d96570" stop-opacity="0.58" />
+      <stop offset="100%" stop-color="#131c31" stop-opacity="0.98" />
+    </linearGradient>
+
+    <linearGradient id="b-top" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#324a78" />
+      <stop offset="100%" stop-color="#1d2c4a" />
+    </linearGradient>
+    <linearGradient id="b-left" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#16223a" />
+      <stop offset="100%" stop-color="#0a111f" />
+    </linearGradient>
+    <linearGradient id="b-right" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#203254" />
+      <stop offset="100%" stop-color="#0e1626" />
+    </linearGradient>
+
+    <linearGradient id="eco-top" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#34A853" />
+      <stop offset="100%" stop-color="#175c2c" />
+    </linearGradient>
+    <linearGradient id="water-top" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4285F4" stop-opacity="0.48" />
+      <stop offset="52%" stop-color="#21467a" stop-opacity="0.62" />
+      <stop offset="100%" stop-color="#0d1b33" stop-opacity="0.78" />
+    </linearGradient>
+
+    <!-- Rain & Mist -->
+    <linearGradient id="bottom-mist" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b101a" stop-opacity="0" />
+      <stop offset="55%" stop-color="#0b101a" stop-opacity="0.44" />
+      <stop offset="100%" stop-color="#0b101a" stop-opacity="0.97" />
+    </linearGradient>
+    <linearGradient id="rain-blue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8ab4f8" stop-opacity="0" />
+      <stop offset="60%" stop-color="#8ab4f8" stop-opacity="0.52" />
+      <stop offset="100%" stop-color="#8ab4f8" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="rain-lilac" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c58af9" stop-opacity="0" />
+      <stop offset="58%" stop-color="#c58af9" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#c58af9" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .gfont { font-family: 'Google Sans', 'Product Sans', 'Inter', system-ui, -apple-system, sans-serif; }
+    @keyframes rainSlow {
+      0% { transform: translate(0px, -180px); opacity: 0; }
+      18% { opacity: 0.72; }
+      82% { opacity: 0.5; }
+      100% { transform: translate(-48px, 1200px); opacity: 0; }
+    }
+    @keyframes rainFast {
+      0% { transform: translate(0px, -220px); opacity: 0; }
+      15% { opacity: 0.58; }
+      85% { opacity: 0.36; }
+      100% { transform: translate(-68px, 1220px); opacity: 0; }
+    }
+    @keyframes orbitPulse {
+      0%, 100% { opacity: 0.28; }
+      50% { opacity: 0.58; }
+    }
+    @keyframes dataFlow {
+      0% { stroke-dashoffset: 64; }
+      100% { stroke-dashoffset: 0; }
+    }
+    @keyframes nodeGlow {
+      0%, 100% { opacity: 0.5; }
+      50% { opacity: 1; }
+    }
+    @keyframes floatBob {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-9px); }
+    }
+    @keyframes ripple {
+      0% { opacity: 0.65; transform: scale(0.45); }
+      100% { opacity: 0; transform: scale(1.45); }
+    }
+    @keyframes starSpin {
+      0%, 100% { transform: scale(1); opacity: 0.9; }
+      50% { transform: scale(1.16); opacity: 1; }
+    }
+    .r-slow { animation: rainSlow 5.2s linear infinite; }
+    .r-med  { animation: rainSlow 3.8s linear infinite; }
+    .r-fast { animation: rainFast 2.6s linear infinite; }
+    .orbit  { animation: orbitPulse 8s ease-in-out infinite; }
+    .flow   { stroke-dasharray: 10 22; animation: dataFlow 3.1s linear infinite; }
+    .node   { animation: nodeGlow 4s ease-in-out infinite; }
+    .bob    { animation: floatBob 6.5s ease-in-out infinite; }
+    .bob-2  { animation: floatBob 7.8s ease-in-out infinite; animation-delay: -2.5s; }
+    .rip    { transform-box: fill-box; transform-origin: center; animation: ripple 3.6s ease-out infinite; }
+    .star   { transform-box: fill-box; transform-origin: center; animation: starSpin 4.6s ease-in-out infinite; }
+    .d1 { animation-delay: -0.6s; }
+    .d2 { animation-delay: -1.4s; }
+    .d3 { animation-delay: -2.2s; }
+    .d4 { animation-delay: -3.0s; }
+    .d5 { animation-delay: -3.8s; }
+    .d6 { animation-delay: -4.5s; }
+    @media (prefers-reduced-motion: reduce) {
+      .r-slow, .r-med, .r-fast, .orbit, .flow, .node, .bob, .bob-2, .rip, .star { animation: none; }
+      .r-slow, .r-med, .r-fast { opacity: 0.22; }
+      .orbit { opacity: 0.34; }
+      .node { opacity: 0.78; }
+      .rip { opacity: 0.35; }
+    }
+  </style>
+
+  <!-- Sky & Google/Gemini aurora washes -->
+  <rect width="1920" height="1080" fill="url(#sky)" />
+  <rect width="1920" height="1080" fill="url(#aurora-blue)" />
+  <rect width="1920" height="1080" fill="url(#aurora-gemini)" />
+  <rect width="1920" height="1080" fill="url(#aurora-green)" />
+  <rect width="1920" height="1080" fill="url(#aurora-yellow)" />
+
+  <!-- Subtle distant isometric lattice -->
+  <g stroke="#8ab4f8" stroke-opacity="0.06" stroke-width="1" fill="none">
+    <path d="M 0 350 L 960 830 L 1920 350" />
+    <path d="M 0 470 L 960 950 L 1920 470" />
+    <path d="M 160 210 L 960 610 L 1760 210" />
+  </g>
+
+  <!-- Orbital Arcs in Google / Gemini Gradient -->
+  <g fill="none" stroke-linecap="round">
+    <ellipse class="orbit" cx="960" cy="390" rx="770" ry="205" stroke="url(#google-bar)" stroke-width="1.6" stroke-dasharray="12 14" transform="rotate(-6 960 390)" />
+    <ellipse class="orbit d3" cx="960" cy="390" rx="565" ry="148" stroke="url(#gemini-grad)" stroke-width="1.2" stroke-dasharray="5 11" transform="rotate(4 960 390)" />
+  </g>
+
+  <!-- Project Suncatcher: Orbiting TPU Satellite (Top-Left) -->
+  <g class="bob">
+    <line x1="340" y1="260" x2="395" y2="232" stroke="#8ab4f8" stroke-width="1.5" stroke-opacity="0.55" />
+    <polygon points="365,248 425,218 485,248 425,278" fill="#17284a" stroke="#4285F4" stroke-width="1.4" />
+    <polygon points="365,248 425,278 425,292 365,262" fill="#0d172e" />
+    <polygon points="485,248 425,278 425,292 485,262" fill="#142342" />
+    <circle class="node" cx="425" cy="248" r="4.5" fill="#4285F4" />
+    <path class="flow" d="M 425 278 Q 570 390 740 468" fill="none" stroke="#4285F4" stroke-width="1.6" stroke-opacity="0.7" />
+    <text class="gfont" x="425" y="196" text-anchor="middle" fill="#a8c7fa" font-size="18" font-weight="600" letter-spacing="0.4">Project Suncatcher</text>
+    <text class="gfont" x="425" y="213" text-anchor="middle" fill="#8492a6" font-size="12" letter-spacing="0.8">ORBITAL TPU · 2026</text>
+  </g>
+
+  <!-- Quantum AI × MIT Node (Top-Right) -->
+  <g class="bob-2">
+    <polygon points="1435,250 1495,220 1555,250 1495,280" fill="#231c3d" stroke="#c58af9" stroke-width="1.4" />
+    <polygon points="1435,250 1495,280 1495,294 1435,264" fill="#130f24" />
+    <polygon points="1555,250 1495,280 1495,294 1555,264" fill="#1c1633" />
+    <circle class="node d2" cx="1495" cy="250" r="4.5" fill="#EA4335" />
+    <path class="flow d2" d="M 1495 280 Q 1345 388 1190 468" fill="none" stroke="#c58af9" stroke-width="1.6" stroke-opacity="0.7" />
+    <text class="gfont" x="1495" y="198" text-anchor="middle" fill="#e9d2fd" font-size="18" font-weight="600" letter-spacing="0.4">Quantum AI × MIT</text>
+    <text class="gfont" x="1495" y="215" text-anchor="middle" fill="#8492a6" font-size="12" letter-spacing="0.8">COMMERCIAL DEAL · 2026</text>
+  </g>
+
+  <!-- MAIN ISOMETRIC GOOGLE 2026 UTOPIA WORLD -->
+  <g transform="translate(0, 26)">
+    <!-- Underside 4-color reflection glow -->
+    <ellipse cx="960" cy="705" rx="475" ry="72" fill="url(#google-bar)" opacity="0.14" />
+
+    <!-- Main isometric diamond deck -->
+    <polygon points="960,340 1450,585 960,830 470,585" fill="url(#deck-top)" stroke="#8ab4f8" stroke-opacity="0.34" stroke-width="1.5" />
+    <polygon points="470,585 960,830 960,874 470,629" fill="url(#deck-left)" stroke="#4285F4" stroke-opacity="0.28" stroke-width="1" />
+    <polygon points="1450,585 960,830 960,874 1450,629" fill="url(#deck-right)" stroke="#9B72CB" stroke-opacity="0.28" stroke-width="1" />
+
+    <!-- Signature Google 4-Color Rim Strip -->
+    <polyline points="470,602 960,847 1450,602" fill="none" stroke="url(#google-bar)" stroke-width="3" stroke-opacity="0.85" />
+
+    <!-- Subtle isometric city grid -->
+    <g stroke="#8ab4f8" stroke-opacity="0.16" stroke-width="1.1">
+      <line x1="838" y1="401" x2="1328" y2="646" />
+      <line x1="715" y1="463" x2="1205" y2="708" />
+      <line x1="593" y1="524" x2="1083" y2="769" />
+      <line x1="1082" y1="401" x2="592" y2="646" />
+      <line x1="1205" y1="463" x2="715" y2="708" />
+      <line x1="1327" y1="524" x2="837" y2="769" />
+    </g>
+
+    <!-- Rainwater Basin with ripples -->
+    <polygon points="960,602 1112,678 960,754 808,678" fill="url(#water-top)" stroke="#8ab4f8" stroke-opacity="0.45" stroke-width="1.2" />
+    <ellipse class="rip" cx="960" cy="670" rx="34" ry="16" fill="none" stroke="#8ab4f8" stroke-width="1.3" />
+    <ellipse class="rip d2" cx="908" cy="686" rx="22" ry="10" fill="none" stroke="#c58af9" stroke-width="1.1" />
+    <ellipse class="rip d4" cx="1018" cy="692" rx="26" ry="12" fill="none" stroke="#34A853" stroke-width="1.1" />
+
+    <!-- Waymo Autonomous Transit Loop (Green) -->
+    <path class="flow" d="M 593 524 L 960 708 L 1327 524" fill="none" stroke="#34A853" stroke-width="2.4" />
+    <path class="flow d2" d="M 715 463 L 960 585 L 1205 463" fill="none" stroke="#4285F4" stroke-width="1.7" />
+    <circle class="node d1" cx="765" cy="610" r="4.5" fill="#34A853" />
+    <circle class="node d3" cx="1175" cy="600" r="4.5" fill="#34A853" />
+
+    <!-- District 1: Project Genie 4 Eco-World Terrace (Green) -->
+    <g>
+      <polygon points="685,522 778,476 871,522 778,568" fill="url(#eco-top)" stroke="#81c995" stroke-opacity="0.55" stroke-width="1.1" />
+      <polygon points="685,522 778,568 778,588 685,542" fill="#0d331a" />
+      <polygon points="871,522 778,568 778,588 871,542" fill="#134725" />
+      <circle cx="745" cy="512" r="11" fill="#34A853" opacity="0.92" />
+      <circle cx="780" cy="498" r="14" fill="#81c995" opacity="0.9" />
+      <circle cx="814" cy="516" r="10" fill="#258040" opacity="0.92" />
+    </g>
+
+    <!-- Back-Left Tower: Gemini Agent / Workspace -->
+    <g>
+      <polygon points="775,308 838,276 901,308 838,340" fill="url(#b-top)" />
+      <polygon points="775,308 838,340 838,480 775,448" fill="url(#b-left)" />
+      <polygon points="901,308 838,340 838,480 901,448" fill="url(#b-right)" />
+      <line x1="846" y1="360" x2="892" y2="337" stroke="#4285F4" stroke-width="2" />
+      <line x1="846" y1="388" x2="892" y2="365" stroke="#34A853" stroke-width="1.8" />
+      <line x1="846" y1="416" x2="892" y2="393" stroke="#FBBC04" stroke-width="1.8" />
+    </g>
+
+    <!-- Back-Right Tower: Quantum / Cryostat Hub -->
+    <g>
+      <polygon points="1028,292 1094,259 1160,292 1094,325" fill="url(#b-top)" />
+      <polygon points="1028,292 1094,325 1094,478 1028,445" fill="url(#b-left)" />
+      <polygon points="1160,292 1094,325 1094,478 1160,445" fill="url(#b-right)" />
+      <line x1="1102" y1="344" x2="1150" y2="320" stroke="#EA4335" stroke-width="2" />
+      <line x1="1102" y1="374" x2="1150" y2="350" stroke="#c58af9" stroke-width="1.8" />
+      <line x1="1102" y1="404" x2="1150" y2="380" stroke="#4285F4" stroke-width="1.8" />
+    </g>
+
+    <!-- CENTRAL SPIRE: GEMINI 4 CORE (Argon · Carbon · Neon · Helium) -->
+    <g>
+      <polygon points="906,202 960,175 1014,202 960,229" fill="url(#gemini-grad)" opacity="0.92" />
+      <polygon points="906,202 960,229 960,552 906,525" fill="url(#spire-l)" />
+      <polygon points="1014,202 960,229 960,552 1014,525" fill="url(#spire-r)" />
+      <line x1="960" y1="175" x2="960" y2="552" stroke="#edf2f7" stroke-opacity="0.45" stroke-width="1.2" />
+      <!-- glowing Google-4 floor bands -->
+      <polyline points="906,272 960,299 1014,272" fill="none" stroke="#4285F4" stroke-width="2" />
+      <polyline points="906,342 960,369 1014,342" fill="none" stroke="#EA4335" stroke-width="2" />
+      <polyline points="906,412 960,439 1014,412" fill="none" stroke="#FBBC04" stroke-width="2" />
+      <polyline points="906,482 960,509 1014,482" fill="none" stroke="#34A853" stroke-width="2" />
+      <!-- Crown: Signature 4-Point Gemini Sparkle Star -->
+      <path class="star" d="M 960 92 Q 962 128 994 130 Q 962 132 960 168 Q 958 132 926 130 Q 958 128 960 92 Z" fill="url(#gemini-grad)" />
+    </g>
+
+    <!-- Front-Right Civic Hub: Co-Scientist Research Beacon (Yellow) -->
+    <g>
+      <polygon points="1138,482 1218,442 1298,482 1218,522" fill="url(#b-top)" />
+      <polygon points="1138,482 1218,522 1218,608 1138,568" fill="url(#b-left)" />
+      <polygon points="1298,482 1218,522 1218,608 1298,568" fill="url(#b-right)" />
+      <polygon points="1178,468 1218,448 1258,468 1218,488" fill="#FBBC04" opacity="0.4" />
+      <line x1="1228" y1="538" x2="1288" y2="508" stroke="#FBBC04" stroke-width="2.2" />
+      <line x1="1228" y1="562" x2="1288" y2="532" stroke="#FBBC04" stroke-opacity="0.6" stroke-width="1.6" />
+      <line x1="1148" y1="526" x2="1208" y2="556" stroke="#4285F4" stroke-opacity="0.6" stroke-width="1.6" />
+    </g>
+
+    <!-- Sky-Bridges connecting the ecosystem -->
+    <g fill="none" stroke-linecap="round">
+      <path d="M 885 382 L 908 394" stroke="#4285F4" stroke-width="3" />
+      <path d="M 1012 378 L 1034 367" stroke="#9B72CB" stroke-width="3" />
+      <path d="M 1094 448 L 1144 474" stroke="#FBBC04" stroke-width="2.6" />
+    </g>
+
+    <!-- Subtle Google Sans 2026 Landmark Callouts -->
+    <g class="gfont" text-anchor="middle">
+      <text x="960" y="74" fill="#edf2f7" font-size="22" font-weight="600" letter-spacing="0.4">Gemini 4</text>
+      <text x="960" y="92" fill="#8ab4f8" font-size="11.5" font-weight="500" letter-spacing="1.4">ARGON · CARBON · NEON · HELIUM</text>
+
+      <text x="640" y="592" fill="#81c995" font-size="14" font-weight="600">Genie 4</text>
+      <text x="1295" y="428" fill="#fdd663" font-size="14" font-weight="600">Co-Scientist</text>
+      <text x="720" y="692" fill="#81c995" font-size="12.5" font-weight="500">Waymo · 15 Metros · 7K+ Fleet</text>
+    </g>
+  </g>
+
+  <!-- Soft lower mist for Home greeting & composer clarity -->
+  <rect x="0" y="630" width="1920" height="450" fill="url(#bottom-mist)" />
+
+  <!-- Animated rain in Google blue & Gemini lilac -->
+  <g transform="rotate(6 960 540)">
+    <rect class="r-slow d1" x="120" y="0" width="1.5" height="115" fill="url(#rain-blue)" />
+    <rect class="r-fast d3" x="240" y="0" width="1.2" height="150" fill="url(#rain-lilac)" />
+    <rect class="r-med  d2" x="380" y="0" width="1.4" height="125" fill="url(#rain-blue)" />
+    <rect class="r-slow d4" x="520" y="0" width="1.2" height="110" fill="url(#rain-lilac)" />
+    <rect class="r-fast d1" x="660" y="0" width="1.6" height="165" fill="url(#rain-blue)" />
+    <rect class="r-med  d5" x="810" y="0" width="1.3" height="120" fill="url(#rain-lilac)" />
+    <rect class="r-slow d2" x="950" y="0" width="1.5" height="135" fill="url(#rain-blue)" />
+    <rect class="r-fast d6" x="1090" y="0" width="1.2" height="160" fill="url(#rain-lilac)" />
+    <rect class="r-med  d3" x="1235" y="0" width="1.5" height="130" fill="url(#rain-blue)" />
+    <rect class="r-slow d1" x="1375" y="0" width="1.3" height="115" fill="url(#rain-lilac)" />
+    <rect class="r-fast d4" x="1510" y="0" width="1.6" height="170" fill="url(#rain-blue)" />
+    <rect class="r-med  d6" x="1660" y="0" width="1.2" height="120" fill="url(#rain-lilac)" />
+    <rect class="r-slow d3" x="1800" y="0" width="1.5" height="110" fill="url(#rain-blue)" />
+    <rect class="r-fast d2" x="310" y="0" width="1.1" height="145" fill="url(#rain-blue)" />
+    <rect class="r-med  d4" x="740" y="0" width="1.1" height="120" fill="url(#rain-lilac)" />
+    <rect class="r-slow d5" x="1165" y="0" width="1.1" height="135" fill="url(#rain-blue)" />
+    <rect class="r-fast d5" x="1445" y="0" width="1.2" height="150" fill="url(#rain-lilac)" />
+    <rect class="r-med  d1" x="1730" y="0" width="1.1" height="125" fill="url(#rain-blue)" />
+  </g>
+</svg>

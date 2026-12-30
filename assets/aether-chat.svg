@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="top-gemini" cx="86%" cy="14%" r="48%">
+      <stop offset="0%" stop-color="#9B72CB" stop-opacity="0.16" />
+      <stop offset="48%" stop-color="#4285F4" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#0b101a" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="bottom-google" cx="12%" cy="88%" r="42%">
+      <stop offset="0%" stop-color="#34A853" stop-opacity="0.1" />
+      <stop offset="55%" stop-color="#FBBC04" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#0b101a" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="gemini-star" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4285F4" />
+      <stop offset="50%" stop-color="#9B72CB" />
+      <stop offset="100%" stop-color="#D96570" />
+    </linearGradient>
+    <pattern id="iso-grid" width="96" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 96 24 L 48 48 L 0 24 Z" fill="none" stroke="#8ab4f8" stroke-opacity="0.055" stroke-width="0.9" />
+    </pattern>
+    <linearGradient id="drop-b" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8ab4f8" stop-opacity="0" />
+      <stop offset="60%" stop-color="#8ab4f8" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#8ab4f8" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="drop-p" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c58af9" stop-opacity="0" />
+      <stop offset="55%" stop-color="#c58af9" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#c58af9" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    @keyframes driftRain {
+      0% { transform: translate(0px, -180px); opacity: 0; }
+      20% { opacity: 0.62; }
+      80% { opacity: 0.42; }
+      100% { transform: translate(-36px, 1200px); opacity: 0; }
+    }
+    @keyframes ringBreath {
+      0%, 100% { opacity: 0.16; }
+      50% { opacity: 0.3; }
+    }
+    .d { animation: driftRain 5.8s linear infinite; }
+    .d-fast { animation: driftRain 4.1s linear infinite; }
+    .ring { animation: ringBreath 10s ease-in-out infinite; }
+    .o1 { animation-delay: -0.9s; }
+    .o2 { animation-delay: -2.1s; }
+    .o3 { animation-delay: -3.4s; }
+    .o4 { animation-delay: -4.6s; }
+    @media (prefers-reduced-motion: reduce) {
+      .d, .d-fast, .ring { animation: none; }
+      .d, .d-fast { opacity: 0.2; }
+      .ring { opacity: 0.18; }
+    }
+  </style>
+
+  <!-- Low-noise ambient canvas keeping prose & code crisp -->
+  <rect width="1920" height="1080" fill="#0b101a" />
+  <rect width="1920" height="1080" fill="url(#iso-grid)" />
+  <rect width="1920" height="1080" fill="url(#top-gemini)" />
+  <rect width="1920" height="1080" fill="url(#bottom-google)" />
+
+  <!-- Subtle corner orbital rings & faint Gemini star -->
+  <g fill="none" stroke-linecap="round">
+    <circle class="ring" cx="1760" cy="140" r="320" stroke="#4285F4" stroke-width="1" stroke-dasharray="8 16" />
+    <circle class="ring o2" cx="1760" cy="140" r="220" stroke="#9B72CB" stroke-width="0.9" stroke-dasharray="3 10" />
+    <circle class="ring o3" cx="140" cy="960" r="290" stroke="#34A853" stroke-width="0.9" stroke-dasharray="6 14" />
+  </g>
+  <path opacity="0.2" d="M 1760 88 Q 1762 136 1806 140 Q 1762 144 1760 192 Q 1758 144 1714 140 Q 1758 136 1760 88 Z" fill="url(#gemini-star)" />
+
+  <!-- Subtle corner isometric mini-cube -->
+  <g opacity="0.26" transform="translate(1680, 820)">
+    <polygon points="80,0 160,40 80,80 0,40" fill="#17284a" stroke="#4285F4" stroke-width="1" />
+    <polygon points="0,40 80,80 80,145 0,105" fill="#0d172e" stroke="#4285F4" stroke-opacity="0.45" stroke-width="0.8" />
+    <polygon points="160,40 80,80 80,145 160,105" fill="#1a1633" stroke="#9B72CB" stroke-opacity="0.45" stroke-width="0.8" />
+  </g>
+
+  <!-- Sparse calm falling rain -->
+  <g transform="rotate(5 960 540)">
+    <rect class="d o1" x="110" y="0" width="1.2" height="130" fill="url(#drop-b)" />
+    <rect class="d-fast o2" x="290" y="0" width="1.4" height="160" fill="url(#drop-p)" />
+    <rect class="d o3" x="490" y="0" width="1.1" height="115" fill="url(#drop-b)" />
+    <rect class="d-fast o4" x="720" y="0" width="1.2" height="145" fill="url(#drop-p)" />
+    <rect class="d o1" x="980" y="0" width="1.1" height="120" fill="url(#drop-b)" />
+    <rect class="d-fast o3" x="1240" y="0" width="1.3" height="155" fill="url(#drop-p)" />
+    <rect class="d o2" x="1480" y="0" width="1.2" height="130" fill="url(#drop-b)" />
+    <rect class="d-fast o4" x="1690" y="0" width="1.4" height="165" fill="url(#drop-p)" />
+    <rect class="d o3" x="1830" y="0" width="1.1" height="110" fill="url(#drop-b)" />
+  </g>
+</svg>

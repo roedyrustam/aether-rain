@@ -1,0 +1,57 @@
+{
+  "id": "aether-rain",
+  "label": "Aether Rain · Google 2026",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0b101a",
+    "foreground": "#edf2f7",
+    "primary": "#4285f4",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#a8c7fa",
+    "sidebar": "#0d1320",
+    "card": "#111827",
+    "homeGlow": "#4285f42a",
+    "border": "#8ab4f824",
+    "cardBorder": "#8ab4f830",
+    "link": "#8ab4f8",
+    "success": "#34a853",
+    "warning": "#fbbc04",
+    "error": "#ea4335",
+    "sidebarStrong": "#070b12",
+    "cardStrong": "#141d2e",
+    "borderStrong": "#8ab4f84a",
+    "cardBorderStrong": "#8ab4f856"
+  },
+  "syntax": {
+    "comment": "#8492a6",
+    "punctuation": "#a7b4c7",
+    "property": "#8ab4f8",
+    "deleted": "#f28b82",
+    "inserted": "#81c995",
+    "tag": "#669df6",
+    "constant": "#fdd663",
+    "number": "#fbbc04",
+    "string": "#81c995",
+    "attrName": "#c58af9",
+    "builtin": "#8ab4f8",
+    "operator": "#9aa8bd",
+    "variable": "#edf2f7",
+    "attrValue": "#fdd663",
+    "keyword": "#c58af9",
+    "function": "#669df6",
+    "className": "#fdd663",
+    "regex": "#f28b82"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/aether-home-animated.webp",
+      "rendering": "auto",
+      "opacity": 0.98
+    },
+    "chat": {
+      "src": "assets/aether-chat-animated.webp",
+      "rendering": "auto",
+      "opacity": 0.62
+    }
+  }
+}
